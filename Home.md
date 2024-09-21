@@ -8,5 +8,5 @@ Hier könnten Notizen und Sitzungs-Protokolle dokumentiert werden.
 - [Unterseite 2](subpages/Seite2.md)
 
 
-[[Seite1]]
-[[Seite2]]
+- [[Seite1]]
+- [[Seite2]]
