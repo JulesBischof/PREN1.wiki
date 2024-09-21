@@ -1,18 +1,16 @@
 # Datum 1
 
-## Anwesende
+**Anwesende**
 
-## Agenda
+**Agenda**
 
-## Ergebnisse
-
-
+**Entscheide**
 
 
 # Datum 2
 
-## Anwesende
+**Anwesende**
 
-## Agenda
+**Agenda**
 
-## Ergebnisse
+**Entscheide**
