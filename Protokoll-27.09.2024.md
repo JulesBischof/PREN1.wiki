@@ -1,5 +1,3 @@
-# 27.09.2024
-
 ## Anwesende
 Sarangan Gopalachandran
 Yannik Merz
