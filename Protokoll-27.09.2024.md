@@ -1,4 +1,4 @@
-# Datum 27.09.2024
+# 27.09.2024
 
 **Anwesende**
 Sarangan Gopalachandran
@@ -51,13 +51,3 @@ Dr.Vogel
 > Ja, laut Herr Vogel darf Software auch Netzwerkbasiert outgesourct sein.
 
 4. Im Anschluss sind die offenen Punkte verteilt worden, mit der Anforderungsliste angefangen und die Sitzung beendet.
-
-***
-
-# Datum 2
-
-**Anwesende**
-
-**Agenda**
-
-**Entscheide**
