@@ -1,6 +1,6 @@
 # 27.09.2024
 
-**Anwesende**
+## Anwesende
 Sarangan Gopalachandran
 Yannik Merz
 Manuel Zihlmann
@@ -10,13 +10,13 @@ Sandro Mösch
 Dr.Vogel
 
 
-**Agenda**
+## Agenda
 1. Was wurde seit dem letzten mal umgesetzt, wie ist die Lage? 
 2. Was muss erledigt werden für Meilensteinabgabe? 
 3. Offene Fragen klären
 
 
-**Ergebnisse**
+## Ergebnisse
 
 1. Status abholen
 > Es laufen die Recherchen zu entsprechenden Themen wie Bildverarbeitung, Radgeometrien, Sensorik, Antirebseektronik, Energiespeicher und Microkontrollern. 
