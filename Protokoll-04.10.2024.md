@@ -11,25 +11,28 @@
 
 ## Ergebnisse
 
-1. Retrospective
-- Was ist gut gelaufen
->
-- Was hat uns gebremst
->
-- Wo stehen Risiken an
->
-- Verbesserungsvorschläge
->
+1. **Retrospective**
+- _Was ist gut gelaufen_
+> <
 
-2. Workflow mit git absprechen
->
+- _Was hat uns gebremst_
+> <
 
-3. Anforderungsliste abschliessen
->
+- _Wo stehen Risiken an_
+> <
 
-4. Morphologischer Kasten aufteilen und beginnen
->
+- _Verbesserungsvorschläge_
+> <
 
-5. Arbeitspakete aufteilen
->
+2. **Workflow mit git absprechen**
+> <
+
+3. **Anforderungsliste abschliessen**
+> <
+
+4. **Morphologischer Kasten aufteilen und beginnen**
+> <
+
+5. **Arbeitspakete aufteilen**
+> <
 
